@@ -64,10 +64,9 @@
 						<header class = "major">
 							<span class="date">Nov. 2024 - Present</span>
 							<h2><a href="#">Autonomy Engineer</a></h2>
-							<p>Designed, Developed and Deployed Autonomy Software for 3 different agricultural robots (ROS/ROS2/C++/Python, Behavior Trees, State Machines, Path Planning, Control, State Estimation and SLAM): TerraMax (Oil Palm Precision Fertilization), TerraPreta (Cover-cropping) and TPV (solar panel inspection)</p>
+							<p>Designed, Developed and Deployed Autonomy Software for 3 different agricultural robots (ROS/ROS2/C++/Python, Behavior Trees, State Machines, Path Planning, Control, State Estimation and SLAM): TerraMax (Oil Palm Precision Fertilization), TerraPreta (Cover-cropping) and TerraSentia+ (TSP) (general purpose robot)</p>
 						</header>
 						<a href="https://www.earthsense.co/" class="image fit"><img src="images/earthsense_full.png" alt="" /></a>
-						
 						<!-- <ul class="actions special">
 							<li><a href="https://github.com/AdityaVaradaraj/PD-Control-SIPR-Lab" class="button large">View Project</a></li>
 						</ul>
@@ -83,13 +82,25 @@
 									<h2><a href="#">Employee Excellence Award 2025</a></h2>
 								</header>
 								<a href="#" class="image fit"><img src="images/EarthSense_Employee_Excellence_2025.jpg" alt="" /></a>
+								<a href="" class="image fit"><img src="images/videoframe_4728.png" alt="" /></a>
+								<a href="" class="image fit"><img src="images/3_robots.JPG" alt="" /></a>
+							</article>
+							<article>
+								<header>
+									<h2><a href="#">Hybrid A* based Path Planner Pipeline</a></h2>
+								</header>
+								<a href="#" class="image fit"><img src="images/zoomed_global_comparison_00008.png" alt="" /></a>
+								<a href="#" class="image fit"><img src="images/zoomed_global_comparison_00016.png" alt="" /></a>
+								<a href="#" class="image fit"><img src="images/plan_hybrid_a_star_rotated_grid.png" alt="" /></a>
+								<a href="#" class="image fit"><img src="images/global_reference_snapshots.png" alt="" /></a>
+								<p>Developed a Gridmap Accumulator Node (a node that filters obstacle data by centroid proximity, accumulates obstacles during turn and clears them after turn) and a highly optimized Hybrid A* Path Planner Node that is capable of replanning at 10 Hz on a 20m x 20m grid with enough obstacles. <br/> In the 1st 2 images, you can see the raw obstacle data accumulated via GNSS + IMU + motion_command EKF on the right and the filtered accumulated obstacle map (output of gridmap accumulator node) on the left.<br/> In the next 2 images, you can see demos of how the Hybrid A* Path Planner is able to plan an obstacle free path around given obstacles.</p>
 							</article>
 							<article>
 								<header>
 									<h2><a href="#">Custom ROS2 Navigation Behavior Tree on the TerraMax precision fertilization robot.</a></h2>
 								</header>
 								<a href="#" class="image fit"><img src="images/Nav_BT.png" alt="" /></a>
-								<p>Designed a custom Behavior Tree using Groot2, BehaviorTree.cpp and custom BT Condition/Action plugins to handle high-level navigation/autonomy including Auto/Manual mode based behavior, Teleop Active/Inactive based behavior, Behavior based on status of Battery, Fertilizer, Localisation, etc., Navigation mode based gains, desired linear speed and speed limits.</p>
+								<p>Designed a custom Behavior Tree using Groot2, BehaviorTree.cpp and custom BT Condition/Action plugins to handle high-level navigation/autonomy including Auto/Manual mode based behavior, Teleop Active/Inactive based behavior, Behavior based on status of Battery, Fertilizer, Localisation, etc., Navigation mode based gains, desired linear speed and speed limits.<br/> <a href="https://www.linkedin.com/posts/mcguireai_ai-robotics-agtech-ugcPost-7466340222465708034-iU0K/?utm_source=share&utm_medium=member_desktop&rcm=ACoAACOGaZoByWZ5bvk6sw_J7D6cQd-gzqUKk0U">TerraMax Autonomy LinkedIn Demo 1</a>,<br/> <a href="https://www.linkedin.com/posts/mcguireai_precisionagriculture-robotics-ai-ugcPost-7466348647228542976-JLxS/?utm_source=share&utm_medium=member_desktop&rcm=ACoAACOGaZoByWZ5bvk6sw_J7D6cQd-gzqUKk0U">TerraMax Autonomy LinkedIn Demo 2</a>,<br/> <a href="https://www.linkedin.com/posts/mcguireai_ai-agriculturerobots-robots-ugcPost-7466350656572891136-MUdQ/?utm_source=share&utm_medium=member_desktop&rcm=ACoAACOGaZoByWZ5bvk6sw_J7D6cQd-gzqUKk0U">TerraMax Autonomy LinkedIn Demo 3</a>,<br/> <a href="https://www.linkedin.com/posts/mcguireai_oilpalm-sustainablepalm-ai-ugcPost-7475200256813719552-HcUS/?utm_source=share&utm_medium=member_desktop&rcm=ACoAACOGaZoByWZ5bvk6sw_J7D6cQd-gzqUKk0U">TerraMax Autonomy LinkedIn Demo 4</a></p>
 							</article>
 							<article>
 								<header>
@@ -102,7 +113,7 @@
 								<header>
 									<h2><a href="#">Reverse Row-follow Autonomy for TPV in Solar fields</a></h2>
 								</header>
-								<p>Implemented reverse row-follow autonomy for a solar field inspection robot (TPV) to handle end-of-row
+								<p>Implemented reverse row-follow autonomy for a solar field inspection robot (an application of TSP) to handle end-of-row
 CAB-line constraints that prevented conventional turning maneuvers</p>
 							</article>
 							<article>
