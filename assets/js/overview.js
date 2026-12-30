@@ -96,14 +96,49 @@ function drawQuadruped(){
   for(const x of [-43,39])bearing(x,253,12)
   for(let x=-21;x<18;x+=7)stroke([[x,236],[x-4,247]],cyan,2)
 }
-function drawRover(){
+// LiDAR field of view as a soft region: 360 degrees around, 90 degrees vertically.
+// Faint wedges mark the full region in profile; a brighter slice sweeps around it.
+function drawScan(turn,front){
+  const reach=76, limit=Math.PI/4
+  const fade=pen.createRadialGradient(0,252,15,0,252,reach)
+  fade.addColorStop(0,cyan)
+  fade.addColorStop(1,'#6ee6ff00')
+  pen.fillStyle=fade
+  const slice=(angle,alpha)=>{
+    pen.globalAlpha=alpha
+    pen.beginPath()
+    pen.moveTo(0,252)
+    for(let step=-6;step<=6;step++){
+      const elevation=step*limit/6, out=Math.cos(elevation)*reach
+      pen.lineTo(Math.cos(angle)*out,252-Math.sin(elevation)*reach+Math.sin(angle)*out*.24)
+    }
+    pen.fill()
+  }
+  if(!front)for(const side of [0,Math.PI])slice(side,.3)
+  for(let i=0;i<24;i++){
+    const angle=turn-i*.045
+    if(Math.sin(angle)>0===front)slice(angle,.1*(1-i/24))
+  }
+  pen.globalAlpha=1
+}
+function drawLidar(turn){
+  panel(-13,266,26,7,2)
+  panel(-21,240,42,26,5,'#124379',cyan)
+  panel(-21,247,42,11,0,ink)
+  for(let i=0;i<16;i++){
+    const angle=turn+i*Math.PI/8
+    if(Math.sin(angle)>.1)stroke([[Math.cos(angle)*20,249],[Math.cos(angle)*20,256]],steel,1.2)
+  }
+}
+function drawRover(time){
+  const turn=time*2.4
+  drawScan(turn,false)
   panel(-54,289,108,35,8)
   panel(-37,273,74,16,5)
-  panel(-4,252,8,21)
-  panel(-16,242,32,13,5,ink,cyan)
   for(const x of [-33,32])bearing(x,321,19)
   for(let x=-12;x<=12;x+=6)stroke([[x,300],[x,312]],cyan)
-  for(const side of [-1,1])stroke([[side*18,248],[side*53,241]],'#40cfff88')
+  drawLidar(turn)
+  drawScan(turn,true)
 }
 function drawOverview(time){
   const w=illustration.clientWidth
@@ -129,7 +164,7 @@ function drawOverview(time){
   for(const [x,robot] of [[86,drawRover],[249,drawArmIcon],[426,drawHuman],[585,drawQuadruped]]){
     pen.save()
     pen.translate(x,0)
-    robot()
+    robot(time)
     pen.restore()
   }
   const scan=218+142*Math.sin(time*.48)
