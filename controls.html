@@ -1,180 +1,152 @@
-<!DOCTYPE HTML>
-<!--
-	Massively by HTML5 UP
-	html5up.net | @ajlkn
-	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
--->
-<html>
-	<head>
-		<title>Controls Page</title>
-		<meta charset="utf-8" />
-		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
-		<link rel="stylesheet" href="assets/css/main.css" />
-		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
-	</head>
-	<body class="is-preload">
-
-		<!-- Wrapper -->
-		<div id="wrapper" class="fade-in">
-
-			<!-- Intro -->
-				<div id="intro">
-					<a href="#" class="image"><img src="images/DP-modified.png" alt="" /></a>
-					<h1>I am<br />
-					Aditya Varadaraj</h1>
-					<p>An Autonomy Engineer at EarthSense, Inc., an Agricultural Robotics startup in Champaign, IL, USA.<br/> A UMD'23 Robotics Alumni <br/>
-					   </p>
-					<ul class="actions">
-						<li><a href="#header" class="button icon solid solo fa-arrow-down scrolly">Continue</a></li>
-					</ul>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Control Systems | Aditya Varadaraj</title>
+<meta name="description" content="Control projects: PD, impedance, sliding mode, LQR, LQG and MPC.">
+<link rel="stylesheet" href="assets/css/theme.css">
+<script src="assets/js/theme.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+	<a class="name" href="index.html">Aditya Varadaraj</a>
+	<nav aria-label="Main">
+		<details class="menu wide">
+			<summary>Experience</summary>
+			<div>
+				<a href="earthsense.html">EarthSense <small>2024–Present</small></a>
+				<a href="addverb.html">Addverb USA <small>2023–2024</small></a>
+				<a href="chopra_lab.html">Chopra Lab UMD <small>2022</small></a>
+			</div>
+		</details>
+		<details class="menu wide">
+			<summary class="current">Personal Projects</summary>
+			<div>
+				<a href="planning.html">Planning</a>
+				<a href="controls.html" aria-current="page">Control Systems</a>
+				<a href="vision.html">Vision</a>
+				<a href="ros.html">ROS/C++</a>
+				<a href="ml.html">ML</a>
+			</div>
+		</details>
+		<a class="wide" href="robot-learning.html">Robot Learning</a>
+		<a class="wide" href="https://drive.google.com/drive/folders/1zoP0alJFejhrIkXA3fdydZeXoQIAhM6Y?usp=sharing">Résumé</a>
+		<details class="menu narrow">
+			<summary>Menu</summary>
+			<div>
+				<strong>Experience</strong>
+				<a href="earthsense.html">EarthSense <small>2024–Present</small></a>
+				<a href="addverb.html">Addverb USA <small>2023–2024</small></a>
+				<a href="chopra_lab.html">Chopra Lab UMD <small>2022</small></a>
+				<strong>Personal Projects</strong>
+				<a href="planning.html">Planning</a>
+				<a href="controls.html" aria-current="page">Control Systems</a>
+				<a href="vision.html">Vision</a>
+				<a href="ros.html">ROS/C++</a>
+				<a href="ml.html">ML</a>
+				<strong>More</strong>
+				<a href="robot-learning.html">Robot Learning</a>
+				<a href="https://drive.google.com/drive/folders/1zoP0alJFejhrIkXA3fdydZeXoQIAhM6Y?usp=sharing">Résumé</a>
+				<div class="icons">
+					<a href="https://github.com/AdityaVaradaraj/" aria-label="GitHub" title="GitHub"><svg viewBox="0 0 496 512" aria-hidden="true"><path transform="matrix(1 0 0 -1 0 448)" d="M165.9 50.5996c0 -2 -2.30078 -3.59961 -5.2002 -3.59961c-3.2998 -0.299805 -5.60059 1.2998 -5.60059 3.59961c0 2 2.30078 3.60059 5.2002 3.60059c3 0.299805 5.60059 -1.2998 5.60059 -3.60059zM134.8 55.0996c0.700195 2 3.60059 3 6.2002 2.30078 c3 -0.900391 4.90039 -3.2002 4.2998 -5.2002c-0.599609 -2 -3.59961 -3 -6.2002 -2c-3 0.599609 -5 2.89941 -4.2998 4.89941zM179 56.7998c2.90039 0.299805 5.59961 -1 5.90039 -2.89941c0.299805 -2 -1.7002 -3.90039 -4.60059 -4.60059 c-3 -0.700195 -5.59961 0.600586 -5.89941 2.60059c-0.300781 2.2998 1.69922 4.19922 4.59961 4.89941zM244.8 440c138.7 0 251.2 -105.3 251.2 -244c0 -110.9 -67.7998 -205.8 -167.8 -239c-12.7002 -2.2998 -17.2998 5.59961 -17.2998 12.0996 c0 8.2002 0.299805 49.9004 0.299805 83.6006c0 23.5 -7.7998 38.5 -17 46.3994c55.8994 6.30078 114.8 14 114.8 110.5c0 27.4004 -9.7998 41.2002 -25.7998 58.9004c2.59961 6.5 11.0996 33.2002 -2.60059 67.9004c-20.8994 6.59961 -69 -27 -69 -27 c-20 5.59961 -41.5 8.5 -62.7998 8.5s-42.7998 -2.90039 -62.7998 -8.5c0 0 -48.0996 33.5 -69 27c-13.7002 -34.6006 -5.2002 -61.4004 -2.59961 -67.9004c-16 -17.5996 -23.6006 -31.4004 -23.6006 -58.9004c0 -96.1992 56.4004 -104.3 112.3 -110.5 c-7.19922 -6.59961 -13.6992 -17.6992 -16 -33.6992c-14.2998 -6.60059 -51 -17.7002 -72.8994 20.8994c-13.7002 23.7998 -38.6006 25.7998 -38.6006 25.7998c-24.5 0.300781 -1.59961 -15.3994 -1.59961 -15.3994c16.4004 -7.5 27.7998 -36.6006 27.7998 -36.6006 c14.7002 -44.7998 84.7002 -29.7998 84.7002 -29.7998c0 -21 0.299805 -55.2002 0.299805 -61.3994c0 -6.5 -4.5 -14.4004 -17.2998 -12.1006c-99.7002 33.4004 -169.5 128.3 -169.5 239.2c0 138.7 106.1 244 244.8 244zM97.2002 95.0996 c1.2998 1.30078 3.59961 0.600586 5.2002 -1c1.69922 -1.89941 2 -4.19922 0.699219 -5.19922c-1.2998 -1.30078 -3.59961 -0.600586 -5.19922 1c-1.7002 1.89941 -2 4.19922 -0.700195 5.19922zM86.4004 103.2c0.699219 1 2.2998 1.2998 4.2998 0.700195 c2 -1 3 -2.60059 2.2998 -3.90039c-0.700195 -1.40039 -2.7002 -1.7002 -4.2998 -0.700195c-2 1 -3 2.60059 -2.2998 3.90039zM118.8 67.5996c1.2998 1.60059 4.2998 1.30078 6.5 -1c2 -1.89941 2.60059 -4.89941 1.2998 -6.19922 c-1.2998 -1.60059 -4.19922 -1.30078 -6.5 1c-2.2998 1.89941 -2.89941 4.89941 -1.2998 6.19922zM107.4 82.2998c1.59961 1.2998 4.19922 0.299805 5.59961 -2c1.59961 -2.2998 1.59961 -4.89941 0 -6.2002c-1.2998 -1 -4 0 -5.59961 2.30078 c-1.60059 2.2998 -1.60059 4.89941 0 5.89941z"/></svg></a>
+					<a href="https://www.linkedin.com/in/aditya-varadaraj-02272a147/" aria-label="LinkedIn" title="LinkedIn"><svg viewBox="0 0 448 512" aria-hidden="true"><path transform="matrix(1 0 0 -1 0 448)" d="M416 416c17.5996 0 32 -14.5 32 -32.2998v-383.4c0 -17.7998 -14.4004 -32.2998 -32 -32.2998h-384.1c-17.6006 0 -31.9004 14.5 -31.9004 32.2998v383.4c0 17.7998 14.2998 32.2998 31.9004 32.2998h384.1zM135.4 32h0.0996094v213.8h-66.5v-213.8h66.4004zM102.2 275 c21.2998 0 38.5 17.2002 38.5 38.5c0 21.2002 -17.2998 38.5 -38.5 38.5c-21.2998 0 -38.5 -17.2998 -38.5 -38.5s17.2002 -38.5 38.5 -38.5zM384.3 32v117.2c0 57.5996 -12.5 101.899 -79.7002 101.899c-32.2998 0 -54 -17.6992 -62.8994 -34.5h-0.900391v29.2002h-63.7002 v-213.8h66.4004v105.8c0 27.9004 5.2998 54.9004 39.9004 54.9004c34 0 34.5 -31.9004 34.5 -56.7002v-104h66.3994z"/></svg></a>
+					<a href="mailto:varadarajaditya@gmail.com" aria-label="Email" title="Email"><svg viewBox="0 0 512 512" aria-hidden="true"><path transform="matrix(1 0 0 -1 0 448)" d="M502.3 257.2c3.90039 3.09961 9.7002 0.200195 9.7002 -4.7002v-204.5c0 -26.5 -21.5 -48 -48 -48h-416c-26.5 0 -48 21.5 -48 48v204.4c0 5 5.7002 7.7998 9.7002 4.69922c22.3994 -17.3994 52.0996 -39.5 154.1 -113.6 c21.1006 -15.4004 56.7002 -47.7998 92.2002 -47.5996c35.7002 -0.300781 72 32.7998 92.2998 47.5996c102 74.0996 131.601 96.2998 154 113.7zM256 128c-23.2002 -0.400391 -56.5996 29.2002 -73.4004 41.4004c-132.699 96.2998 -142.8 104.8 -173.399 128.699 c-5.7998 4.60059 -9.2002 11.5 -9.2002 18.9004v19c0 26.5 21.5 48 48 48h416c26.5 0 48 -21.5 48 -48v-19c0 -7.40039 -3.40039 -14.4004 -9.2002 -18.9004c-30.5996 -24 -40.7002 -32.3994 -173.399 -128.699c-16.8008 -12.2002 -50.2002 -41.8008 -73.4004 -41.4004z"/></svg></a>
 				</div>
-				<!-- Header -->
-					<header id="header">
-						<!-- <a href="index.html" class="logo">Aditya Varadaraj</a> -->
-						<a href="https://drive.google.com/drive/folders/1zoP0alJFejhrIkXA3fdydZeXoQIAhM6Y?usp=sharing" class="logo primary icon solid fa-download">Resume</a>
-					</header>
-
-				<!-- Nav -->
-					<nav id="nav">
-						<ul class="links">
-							<li><a href="ml.html">ML</a></li>
-							<li class="active"><a href="controls.html">Control Systems</a></li>
-							<li><a href="vision.html">Vision</a></li>
-							<li><a href="planning.html">Planning</a></li>
-							<li><a href="ros.html">ROS/C++</a></li>
-							<li><a href="earthsense.html">EarthSense</a></li>
-							<li><a href="addverb.html">Addverb USA</a></li>
-                            <li><a href="chopra_lab.html">Chopra Lab UMD</a></li>
-						</ul>
-						<ul class="icons">
-							<!-- <li><a href="#" class="button primary icon solid fa-download">Resume</a></li> -->
-							<li><a href="https://www.linkedin.com/in/aditya-varadaraj-02272a147/" class="icon brands fa-linkedin"><span class="label">LinkedIn</span></a></li>
-							<li><a href="https://github.com/AdityaVaradaraj/" class="icon brands fa-github"><span class="label">GitHub</span></a></li>
-						</ul>
-					</nav>
-
-				<!-- Main -->
-				<div id="main">
-							
-					<!-- Featured Post -->
-					<article class = "post featured">
-						<header class = "major">
-							<span class="date">Jun. 2022 - Dec. 2022</span>
-							<h2><a href="#">PD Control and Simulation<br />
-								of a Soft Robot</a></h2>
-							<p>Researched modelling methods for soft continuum robots including Cosserat Rod Theory, Piecewise Constant Curvature Approximation and FEM methods. Developed code to simulate:<br/> (a) the soft robot inverted pendulum hinged at the start point using Cosserat Rod Theory (PyElastica software) <br/> (b) series of 3 fixed end soft robot segments. <br/> Implemented PD Joint-Space Control for controlling curvature of fixed end 3-segment soft pneumatic robot in horizontal plane.</p>
-						</header>
-						<a href="#" class="image fit"><img src="images/con_1.jpg" alt="" /></a>
-						
-						<ul class="actions special">
-							<li><a href="https://github.com/AdityaVaradaraj/PD-Control-SIPR-Lab" class="button large">View Project</a></li>
-						</ul>
-						<ul class="icons alt">
-							<li><a href="#" class="icon brands alt fa-youtube"><span class="label">YouTube</span></a></li>
-						</ul>
-					</article>
-
-					<!-- Posts -->
-						<section class="posts">
-							<article>
-								<header>
-									<span class="date">Nov. 2022 - Dec. 2022</span>
-									<h2><a href="#">Adaptive Stiffness Impedance Control for AnkleBot</a></h2>
-								</header>
-								<a href="#" class="image fit"><img src="images/con_2.jpg" alt="" /></a>
-								<p>Derived the dynamics and Adaptive Stiffness Impedance Control algorithm for the ankle rehabilitation robot in the existing IEEE journal paper. Implemented the control algorithm in Python using scipy odeint to best reproduce the results in the journal paper. Improved the control algorithm by modifying the Cost Function and adding Force-Feedback.</p>
-								<ul class="actions special">
-									<li><a href="https://github.com/AdityaVaradaraj/Ankle_bot" class="button">View Project</a></li>
-								</ul>
-							</article>
-							<article>
-								<header>
-									<span class="date">Apr. 2022 - May 2022</span>
-									<h2><a href="#">Robust Control of Bevel-Tipped Needle for Surgical Procedures</a></h2>
-								</header>
-								<a href="#" class="image fit"><img src="images/con_3.jpg" alt="" /></a>
-								<p>Derived the SMC (Sliding Mode Control), Integral SMC (ISMC), Super Twisting Algorithm (STA) controls algorithms and their finite-time convergence in the existing IEEE journal paper. Implemented the control algorithm in MATLAB to best reproduce the results in the journal paper.</p>
-								<ul class="actions special">
-									<li><a href="https://github.com/AdityaVaradaraj/Robust-Control-of-Bevel-Tipped-Needle" class="button">View Project</a></li>
-								</ul>
-							</article>
-							<article>
-								<header>
-									<span class="date">Nov. 2021 - Dec. 2021</span>
-									<h2><a href="#">LQR and LQG Control of Nonlinear Crane double pendulum system</a></h2>
-								</header>
-								<a href="#" class="image fit"><img src="images/con_4.jpg" alt="" /></a>
-								<p>Derived equations of motion and linearized the non-linear system using Jacobian linearization to obtain state-space equation. Checked controllability and implemented LQR control algorithm in MATLAB for the linearized and original nonlinear system. Checked observability of the system for various choice of output vectors and obtained best Luenberger Observer by pole placement. Plotted response of linearized and original nonlinear systems to initial conditions and unit step input for observable choices of output vector. Implemented LQG for linearized and original nonlinear system in MATLAB for smallest observable output vector. Plotted the initial response and unit step response of the systems.</p>
-								<ul class="actions special">
-									<li><a href="https://github.com/AdityaVaradaraj/LQR-and-LQG-for-Crane-Double-Pendulum-System" class="button">View Project</a></li>
-								</ul>
-							</article>
-							<article>
-								<header>
-									<span class="date">Oct. 2021 - Nov. 2021</span>
-									<h2><a href="#">Holistic Adaptive Model Predictive Control (MPC) of 4WID Autonomous vehicle</a></h2>
-								</header>
-								<a href="#" class="image fit"><img src="images/con_5.jpg" alt="" /></a>
-								<p>Derived and Understood the mechanics/dynamics equations, the controls algorithm and the cost function in the existing IEEE journal paper. Implemented the control algorithm in MATLAB to best reproduce the results in the paper. Tuned some weight and constraint parameters to make the results match the ones given in paper.</p>
-								<ul class="actions special">
-									<li><a href="https://github.com/AdityaVaradaraj/Holistic-Adaptive-MPC-4wID-Vehicle-Paper-validation" class="button">View Project</a></li>
-								</ul>
-							</article>
-						</section>
-
-					<!-- Footer -->
-						<!-- <footer>
-							<div class="pagination">
-								<a href="#" class="page active">1</a>
-								<a href="#" class="page">2</a>
-								<a href="#" class="page">3</a>
-								<span class="extra">&hellip;</span>
-								<a href="#" class="page">8</a>
-								<a href="#" class="page">9</a>
-								<a href="#" class="page">10</a>
-								<a href="#" class="next">Next</a>
-							</div>
-						</footer> -->
-
-				</div>
-
-				<!-- Footer -->
-				<footer id="footer">
-					<section class="split contact">
-						<section class="alt">
-							<h3>Address</h3>
-							<p>Hyattsville, MD</p>
-						</section>
-						<section>
-							<h3>Email</h3>
-							<p><a href="mailto:varadarajaditya@gmail.com">varadarajaditya@gmail.com</a></p>
-						</section>
-						<section>
-							<h3>Social</h3>
-							<ul class="icons">
-								<!-- <li><a href="#" class="button primary icon solid fa-download">Resume</a></li> -->
-								<li><a href="https://www.linkedin.com/in/aditya-varadaraj-02272a147/" class="icon brands fa-linkedin"><span class="label">LinkedIn</span></a></li>
-								<li><a href="https://github.com/AdityaVaradaraj/" class="icon brands fa-github"><span class="label">GitHub</span></a></li>
-							</ul>
-						</section>
-					</section>
-				</footer>
-
-				<!-- Copyright -->
-				<div id="copyright">
-					<ul><li>&copy; Aditya Varadaraj</li></ul>
-				</div>
-
-		</div>
-
-		<!-- Scripts -->
-			<script src="assets/js/jquery.min.js"></script>
-			<script src="assets/js/jquery.scrollex.min.js"></script>
-			<script src="assets/js/jquery.scrolly.min.js"></script>
-			<script src="assets/js/browser.min.js"></script>
-			<script src="assets/js/breakpoints.min.js"></script>
-			<script src="assets/js/util.js"></script>
-			<script src="assets/js/main.js"></script>
-
-	</body>
+			</div>
+		</details>
+	</nav>
+	<!-- Icons: Font Awesome Free, CC BY 4.0 (fontawesome.com/license/free) -->
+	<div class="icons bar">
+		<a href="https://github.com/AdityaVaradaraj/" aria-label="GitHub" title="GitHub"><svg viewBox="0 0 496 512" aria-hidden="true"><path transform="matrix(1 0 0 -1 0 448)" d="M165.9 50.5996c0 -2 -2.30078 -3.59961 -5.2002 -3.59961c-3.2998 -0.299805 -5.60059 1.2998 -5.60059 3.59961c0 2 2.30078 3.60059 5.2002 3.60059c3 0.299805 5.60059 -1.2998 5.60059 -3.60059zM134.8 55.0996c0.700195 2 3.60059 3 6.2002 2.30078 c3 -0.900391 4.90039 -3.2002 4.2998 -5.2002c-0.599609 -2 -3.59961 -3 -6.2002 -2c-3 0.599609 -5 2.89941 -4.2998 4.89941zM179 56.7998c2.90039 0.299805 5.59961 -1 5.90039 -2.89941c0.299805 -2 -1.7002 -3.90039 -4.60059 -4.60059 c-3 -0.700195 -5.59961 0.600586 -5.89941 2.60059c-0.300781 2.2998 1.69922 4.19922 4.59961 4.89941zM244.8 440c138.7 0 251.2 -105.3 251.2 -244c0 -110.9 -67.7998 -205.8 -167.8 -239c-12.7002 -2.2998 -17.2998 5.59961 -17.2998 12.0996 c0 8.2002 0.299805 49.9004 0.299805 83.6006c0 23.5 -7.7998 38.5 -17 46.3994c55.8994 6.30078 114.8 14 114.8 110.5c0 27.4004 -9.7998 41.2002 -25.7998 58.9004c2.59961 6.5 11.0996 33.2002 -2.60059 67.9004c-20.8994 6.59961 -69 -27 -69 -27 c-20 5.59961 -41.5 8.5 -62.7998 8.5s-42.7998 -2.90039 -62.7998 -8.5c0 0 -48.0996 33.5 -69 27c-13.7002 -34.6006 -5.2002 -61.4004 -2.59961 -67.9004c-16 -17.5996 -23.6006 -31.4004 -23.6006 -58.9004c0 -96.1992 56.4004 -104.3 112.3 -110.5 c-7.19922 -6.59961 -13.6992 -17.6992 -16 -33.6992c-14.2998 -6.60059 -51 -17.7002 -72.8994 20.8994c-13.7002 23.7998 -38.6006 25.7998 -38.6006 25.7998c-24.5 0.300781 -1.59961 -15.3994 -1.59961 -15.3994c16.4004 -7.5 27.7998 -36.6006 27.7998 -36.6006 c14.7002 -44.7998 84.7002 -29.7998 84.7002 -29.7998c0 -21 0.299805 -55.2002 0.299805 -61.3994c0 -6.5 -4.5 -14.4004 -17.2998 -12.1006c-99.7002 33.4004 -169.5 128.3 -169.5 239.2c0 138.7 106.1 244 244.8 244zM97.2002 95.0996 c1.2998 1.30078 3.59961 0.600586 5.2002 -1c1.69922 -1.89941 2 -4.19922 0.699219 -5.19922c-1.2998 -1.30078 -3.59961 -0.600586 -5.19922 1c-1.7002 1.89941 -2 4.19922 -0.700195 5.19922zM86.4004 103.2c0.699219 1 2.2998 1.2998 4.2998 0.700195 c2 -1 3 -2.60059 2.2998 -3.90039c-0.700195 -1.40039 -2.7002 -1.7002 -4.2998 -0.700195c-2 1 -3 2.60059 -2.2998 3.90039zM118.8 67.5996c1.2998 1.60059 4.2998 1.30078 6.5 -1c2 -1.89941 2.60059 -4.89941 1.2998 -6.19922 c-1.2998 -1.60059 -4.19922 -1.30078 -6.5 1c-2.2998 1.89941 -2.89941 4.89941 -1.2998 6.19922zM107.4 82.2998c1.59961 1.2998 4.19922 0.299805 5.59961 -2c1.59961 -2.2998 1.59961 -4.89941 0 -6.2002c-1.2998 -1 -4 0 -5.59961 2.30078 c-1.60059 2.2998 -1.60059 4.89941 0 5.89941z"/></svg></a>
+		<a href="https://www.linkedin.com/in/aditya-varadaraj-02272a147/" aria-label="LinkedIn" title="LinkedIn"><svg viewBox="0 0 448 512" aria-hidden="true"><path transform="matrix(1 0 0 -1 0 448)" d="M416 416c17.5996 0 32 -14.5 32 -32.2998v-383.4c0 -17.7998 -14.4004 -32.2998 -32 -32.2998h-384.1c-17.6006 0 -31.9004 14.5 -31.9004 32.2998v383.4c0 17.7998 14.2998 32.2998 31.9004 32.2998h384.1zM135.4 32h0.0996094v213.8h-66.5v-213.8h66.4004zM102.2 275 c21.2998 0 38.5 17.2002 38.5 38.5c0 21.2002 -17.2998 38.5 -38.5 38.5c-21.2998 0 -38.5 -17.2998 -38.5 -38.5s17.2002 -38.5 38.5 -38.5zM384.3 32v117.2c0 57.5996 -12.5 101.899 -79.7002 101.899c-32.2998 0 -54 -17.6992 -62.8994 -34.5h-0.900391v29.2002h-63.7002 v-213.8h66.4004v105.8c0 27.9004 5.2998 54.9004 39.9004 54.9004c34 0 34.5 -31.9004 34.5 -56.7002v-104h66.3994z"/></svg></a>
+		<a href="mailto:varadarajaditya@gmail.com" aria-label="Email" title="Email"><svg viewBox="0 0 512 512" aria-hidden="true"><path transform="matrix(1 0 0 -1 0 448)" d="M502.3 257.2c3.90039 3.09961 9.7002 0.200195 9.7002 -4.7002v-204.5c0 -26.5 -21.5 -48 -48 -48h-416c-26.5 0 -48 21.5 -48 48v204.4c0 5 5.7002 7.7998 9.7002 4.69922c22.3994 -17.3994 52.0996 -39.5 154.1 -113.6 c21.1006 -15.4004 56.7002 -47.7998 92.2002 -47.5996c35.7002 -0.300781 72 32.7998 92.2998 47.5996c102 74.0996 131.601 96.2998 154 113.7zM256 128c-23.2002 -0.400391 -56.5996 29.2002 -73.4004 41.4004c-132.699 96.2998 -142.8 104.8 -173.399 128.699 c-5.7998 4.60059 -9.2002 11.5 -9.2002 18.9004v19c0 26.5 21.5 48 48 48h416c26.5 0 48 -21.5 48 -48v-19c0 -7.40039 -3.40039 -14.4004 -9.2002 -18.9004c-30.5996 -24 -40.7002 -32.3994 -173.399 -128.699c-16.8008 -12.2002 -50.2002 -41.8008 -73.4004 -41.4004z"/></svg></a>
+	</div>
+	<button id="motion" type="button" hidden>Pause</button>
+</header>
+<div class="page-intro bio">
+<h1>Control Systems</h1>
+</div>
+<main id="main">
+<article class="panel project split">
+<div>
+<span class="eyebrow">Jun. 2022 - Dec. 2022</span>
+<h2>PD Control and Simulation of a Soft Robot</h2>
+<p>Researched modelling methods for soft continuum robots including Cosserat Rod Theory, Piecewise Constant Curvature Approximation and FEM methods. Developed code to simulate:<br/> (a) the soft robot inverted pendulum hinged at the start point using Cosserat Rod Theory (PyElastica software) <br/> (b) series of 3 fixed end soft robot segments. <br/> Implemented PD Joint-Space Control for controlling curvature of fixed end 3-segment soft pneumatic robot in horizontal plane.</p>
+<div class="links">
+	<a class="button" href="https://github.com/AdityaVaradaraj/PD-Control-SIPR-Lab" aria-label="View project: PD Control and Simulation of a Soft Robot">View project</a>
+</div>
+</div>
+<figure>
+	<a href="images/con_1.jpg"><img src="images/con_1.jpg" width="1500" height="1200" alt="Simulation plot of a slender soft robot hanging from a fixed point."></a>
+	<figcaption>Simulated soft robot inverted pendulum.</figcaption>
+</figure>
+</article>
+<article class="panel project split">
+<div>
+<span class="eyebrow">Nov. 2022 - Dec. 2022</span>
+<h2>Adaptive Stiffness Impedance Control for AnkleBot</h2>
+<p>Derived the dynamics and Adaptive Stiffness Impedance Control algorithm for the ankle rehabilitation robot in the existing IEEE journal paper. Implemented the control algorithm in Python using scipy odeint to best reproduce the results in the journal paper. Improved the control algorithm by modifying the Cost Function and adding Force-Feedback.</p>
+<div class="links">
+	<a class="button" href="https://github.com/AdityaVaradaraj/Ankle_bot" aria-label="View project: Adaptive Stiffness Impedance Control for AnkleBot">View project</a>
+</div>
+</div>
+<figure>
+	<a href="images/con_2.jpg"><img src="images/con_2.jpg" width="1017" height="661" loading="lazy" alt="Four plots over time: ankle angle against its target, stiffness terms and robot torque."></a>
+	<figcaption>Angle tracking, stiffness and torque with force feedback.</figcaption>
+</figure>
+</article>
+<article class="panel project split">
+<div>
+<span class="eyebrow">Apr. 2022 - May 2022</span>
+<h2>Robust Control of Bevel-Tipped Needle for Surgical Procedures</h2>
+<p>Derived the SMC (Sliding Mode Control), Integral SMC (ISMC), Super Twisting Algorithm (STA) controls algorithms and their finite-time convergence in the existing IEEE journal paper. Implemented the control algorithm in MATLAB to best reproduce the results in the journal paper.</p>
+<div class="links">
+	<a class="button" href="https://github.com/AdityaVaradaraj/Robust-Control-of-Bevel-Tipped-Needle" aria-label="View project: Robust Control of Bevel-Tipped Needle for Surgical Procedures">View project</a>
+</div>
+</div>
+<figure>
+	<a href="images/con_3.jpg"><img src="images/con_3.jpg" width="1062" height="642" loading="lazy" alt="Diagram of a needle bending inside tissue at different spin duty cycles."></a>
+	<figcaption>How spinning a bevel-tipped needle changes its curve.</figcaption>
+</figure>
+</article>
+<article class="panel project split">
+<div>
+<span class="eyebrow">Nov. 2021 - Dec. 2021</span>
+<h2>LQR and LQG Control of Nonlinear Crane double pendulum system</h2>
+<p>Derived equations of motion and linearized the non-linear system using Jacobian linearization to obtain state-space equation. Checked controllability and implemented LQR control algorithm in MATLAB for the linearized and original nonlinear system. Checked observability of the system for various choice of output vectors and obtained best Luenberger Observer by pole placement. Plotted response of linearized and original nonlinear systems to initial conditions and unit step input for observable choices of output vector. Implemented LQG for linearized and original nonlinear system in MATLAB for smallest observable output vector. Plotted the initial response and unit step response of the systems.</p>
+<div class="links">
+	<a class="button" href="https://github.com/AdityaVaradaraj/LQR-and-LQG-for-Crane-Double-Pendulum-System" aria-label="View project: LQR and LQG Control of Nonlinear Crane double pendulum system">View project</a>
+</div>
+</div>
+<figure>
+	<a href="images/con_4.jpg"><img src="images/con_4.jpg" width="1298" height="812" loading="lazy" alt="Diagram of a cart with two suspended masses, an applied force and two angles."></a>
+	<figcaption>Crane model with two suspended loads.</figcaption>
+</figure>
+</article>
+<article class="panel project split">
+<div>
+<span class="eyebrow">Oct. 2021 - Nov. 2021</span>
+<h2>Holistic Adaptive Model Predictive Control (MPC) of 4WID Autonomous vehicle</h2>
+<p>Derived and Understood the mechanics/dynamics equations, the controls algorithm and the cost function in the existing IEEE journal paper. Implemented the control algorithm in MATLAB to best reproduce the results in the paper. Tuned some weight and constraint parameters to make the results match the ones given in paper.</p>
+<div class="links">
+	<a class="button" href="https://github.com/AdityaVaradaraj/Holistic-Adaptive-MPC-4wID-Vehicle-Paper-validation" aria-label="View project: Holistic Adaptive Model Predictive Control (MPC) of 4WID Autonomous vehicle">View project</a>
+</div>
+</div>
+<figure>
+	<a href="images/con_5.jpg"><img src="images/con_5.jpg" width="710" height="604" loading="lazy" alt="Diagram of a vehicle offset from a curved reference path with heading and lateral errors."></a>
+	<figcaption>Vehicle position and heading relative to the reference path.</figcaption>
+</figure>
+</article>
+</main>
+<footer class="site-footer">
+	<p>© Aditya Varadaraj</p>
+	<div>
+		<a href="mailto:varadarajaditya@gmail.com">varadarajaditya@gmail.com</a>
+		<a href="https://www.linkedin.com/in/aditya-varadaraj-02272a147/">LinkedIn</a>
+		<a href="https://github.com/AdityaVaradaraj/">GitHub</a>
+	</div>
+</footer>
+</body>
 </html>
